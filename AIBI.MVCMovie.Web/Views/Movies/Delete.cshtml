@@ -1,0 +1,44 @@
+@model Movie
+
+@{
+    ViewData["Title"] = "Delete Movie";
+}
+
+<h1>Delete Movie</h1>
+
+<div class="alert alert-warning" role="alert">
+    <strong>Please review the movie details below before confirming deletion.</strong>
+    This action cannot be undone.
+</div>
+
+<h3>Are you sure you want to delete this movie?</h3>
+
+<div class="card mb-4">
+    <div class="card-header">
+        Movie to be deleted
+    </div>
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Id)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Id)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Title)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Title)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.ReleaseDate)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.ReleaseDate)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Genre)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Genre)</dd>
+
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Price)</dt>
+            <dd class="col-sm-9">@Html.DisplayFor(model => model.Price)</dd>
+        </dl>
+    </div>
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <input type="submit" value="Confirm Delete" class="btn btn-danger" />
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

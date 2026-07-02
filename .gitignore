@@ -1,0 +1,8 @@
+movies.db
+movies.db-shm
+movies.db-wal
+bin/
+obj/
+/.vs/AIBI.MVCMovie.slnx/v18
+/.vs/AIBI.MVCMovie.slnx/config
+/.vs/AIBI.MVCMovie.slnx/FileContentIndex
