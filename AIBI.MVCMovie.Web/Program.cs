@@ -1,5 +1,5 @@
+using AIBI.MVCMovie.Domain.Entities;
 using AIBI.MVCMovie.Web.Data;
-using AIBI.MVCMovie.Web.Entities;
 using FluentValidation;
 using Microsoft.EntityFrameworkCore;
 
@@ -18,8 +18,8 @@ using (var scope = app.Services.CreateScope())
     var db = scope.ServiceProvider.GetRequiredService<MovieDbContext>();
     db.Database.EnsureCreated();
 
-    
-    
+
+
     db.Movies.ExecuteDelete();
 
     if (!db.Movies.Any())

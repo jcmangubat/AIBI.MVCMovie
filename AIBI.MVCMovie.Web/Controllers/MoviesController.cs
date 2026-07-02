@@ -1,5 +1,5 @@
+using AIBI.MVCMovie.Domain.Entities;
 using AIBI.MVCMovie.Web.Data;
-using AIBI.MVCMovie.Web.Entities;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 

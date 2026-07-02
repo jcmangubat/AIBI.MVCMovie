@@ -1,4 +1,4 @@
-using AIBI.MVCMovie.Web.Entities;
+using AIBI.MVCMovie.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace AIBI.MVCMovie.Web.Data;

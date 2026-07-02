@@ -8,6 +8,12 @@
 <PropertyGroup>
     <NoWarn>$(NoWarn);NU1903</NoWarn>
 </PropertyGroup>
+<ItemGroup>
+  <Compile Remove="Entities\**" />
+  <Content Remove="Entities\**" />
+  <EmbeddedResource Remove="Entities\**" />
+  <None Remove="Entities\**" />
+</ItemGroup>
   <ItemGroup>
     <PackageReference Include="FluentValidation" Version="12.1.1" />
     <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
@@ -16,6 +22,9 @@
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.9" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AIBI.MVCMovie.Domain\AIBI.MVCMovie.Domain.csproj" />
   </ItemGroup>
 
 </Project>

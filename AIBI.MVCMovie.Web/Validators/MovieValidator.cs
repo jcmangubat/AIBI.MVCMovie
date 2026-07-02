@@ -1,4 +1,4 @@
-using AIBI.MVCMovie.Web.Entities;
+using AIBI.MVCMovie.Domain.Entities;
 using FluentValidation;
 
 namespace AIBI.MVCMovie.Web.Validators;
